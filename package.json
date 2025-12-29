@@ -5,17 +5,17 @@
   "private": true,
   "workspaces": [
     "frontend",
-    "authserver"
+    "backend"
   ],
   "scripts": {
     "lars": "lars",
     "lars:config": "lars config",
-    "start": "lars start",
+    "start":  "bash -lc 'npm --prefix backend run start & AUTHSERVER_PID=$!; npm --prefix frontend run start & FRONTEND_PID=$!; trap \"kill $AUTHSERVER_PID $FRONTEND_PID\" INT TERM EXIT; lars start'",
     "build": "cd frontend && npm run build && cd ../authserver && npm run build",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@bsv/lars": "^1.5.0",
-    "@bsv/sdk": "^1.5.2"
+    "@bsv/lars": "^1.5.3",
+    "@bsv/sdk": "^1.6.20"
   }
 }

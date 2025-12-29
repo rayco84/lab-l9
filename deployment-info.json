@@ -11,7 +11,7 @@
       "provider": "LARS",
       "network": "mainnet",
       "run": [
-        "frontend"
+        "frontend", "backend"
       ]
     },
     {
@@ -20,7 +20,7 @@
       "CARSCloudURL": "https://cars.babbage.systems",
       "network": "mainnet",
       "deploy": [
-        "frontend"
+        "backend"
       ],
       "projectID": "7a5630a2178b85ebbe070e42912b0d1d",
       "frontendHostingMethod": "HTTPS"

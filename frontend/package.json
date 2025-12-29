@@ -1,7 +1,7 @@
 {
   "name": "lab-l1-frontend",
   "version": "1.0.0",
-  "description": "Lab L-9 backend — auth server",
+  "description": "Lab L-9 frontend",
   "scripts": {
     "start": "vite",
     "build": "vite build",
